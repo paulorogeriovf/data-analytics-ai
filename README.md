@@ -131,8 +131,6 @@ O dashboard e o assistente são executados em conjunto por meio do Streamlit.
 - Expansão dos indicadores e visualizações.
 - Execução local da aplicação, além do ambiente Google Colab.
 
-## Autor
+## Executar no Google Colab 
 
-**Paulo Rogério**
-
-[GitHub](https://github.com/paulorogeriovf)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1LnRyhuE75kiD5IYG5YuhKPok3RLLNOUv)
