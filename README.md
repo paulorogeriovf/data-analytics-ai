@@ -30,12 +30,11 @@ O princípio central do projeto é: **Python calcula, a IA explica.**
 
 ### Dashboard
 
-<!-- Insira aqui um print do dashboard -->
 ![Dashboard Data Pilot](docs/images/dashboard.png)
+![Dashboard Data Pilot](docs/images/dashboard2.png)
 
 ### Assistente de IA
 
-<!-- Insira aqui um print da conversa com o agente -->
 ![Assistente de IA](docs/images/ai-assistant.png)
 
 ## Ferramentas disponíveis para o agente
